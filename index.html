@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaTech Pro</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tipografía Segoe UI -->
+    <style>
+        body {
+            font-family: "Segoe UI", sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-[#004440] text-white shadow z-50">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-semibold">NovaTech Pro</h1>
+
+            <ul class="flex space-x-6">
+                <li><a href="#inicio" class="hover:text-gray-300 transition">Inicio</a></li>
+                <li><a href="#soluciones" class="hover:text-gray-300 transition">Soluciones</a></li>
+                <li><a href="#clientes" class="hover:text-gray-300 transition">Clientes</a></li>
+                <li><a href="#contacto" class="hover:text-gray-300 transition">Contáctanos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="pt-28">
+        <div class="bg-gradient-to-r from-[#004440] to-[#00695c] text-white text-center py-28 px-5">
+            <h2 class="text-4xl font-bold mb-4">Impulsa tu Empresa</h2>
+            <p class="text-lg mb-6">Estrategias digitales para líderes del mañana</p>
+            <a href="#soluciones"
+               class="bg-white text-[#004440] px-6 py-3 rounded shadow font-semibold hover:bg-gray-200 transition">
+                Descubre Más
+            </a>
+        </div>
+    </section>
+
+    <!-- SOLUCIONES -->
+    <section id="soluciones" class="max-w-6xl mx-auto px-5 py-20 text-center">
+        <h2 class="text-3xl font-bold mb-10">Nuestras Soluciones</h2>
+
+        <div class="grid md:grid-cols-3 gap-10 text-left">
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Consultoría Estratégica</h3>
+                <p class="text-gray-600">Diagnóstico digital, planificación e innovación de procesos internos.</p>
+            </div>
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Desarrollo a Medida</h3>
+                <p class="text-gray-600">Aplicaciones web y móviles creadas según tus flujos de trabajo.</p>
+            </div>
+
+            <div class="space-y-2">
+                <h3 class="text-xl font-semibold">Crecimiento Digital</h3>
+                <p class="text-gray-600">SEO, automatización de ventas y embudos digitales.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENTES -->
+    <section id="clientes" class="bg-gray-100 py-20">
+        <div class="max-w-5xl mx-auto px-5 text-center">
+
+            <h2 class="text-3xl font-bold mb-12">Empresas que confiaron en nosotros</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="bg-white shadow rounded-lg p-6">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1047/1047711.png"
+                         class="w-12 mx-auto mb-4 opacity-80">
+                    <h3 class="font-semibold text-lg">Grupo Tinkuy</h3>
+                    <p class="text-gray-600 text-sm mt-2">
+                        “Digitalizamos todo su espacio logístico en 2 semanas.”
+                    </p>
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-6">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1047/1047711.png"
+                         class="w-12 mx-auto mb-4 opacity-80">
+                    <h3 class="font-semibold text-lg">EnergyLatam</h3>
+                    <p class="text-gray-600 text-sm mt-2">
+                        “Mejoramos sus procesos de atención con una app web escalable.”
+                    </p>
+                </div>
+
+                <div class="bg-white shadow rounded-lg p-6">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1047/1047711.png"
+                         class="w-12 mx-auto mb-4 opacity-80">
+                    <h3 class="font-semibold text-lg">MarketVision</h3>
+                    <p class="text-gray-600 text-sm mt-2">
+                        “Optimización de estrategias digitales con análisis avanzado.”
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-20">
+        <div class="max-w-4xl mx-auto px-5 text-center">
+
+            <h2 class="text-3xl font-bold mb-12">Hablemos de tu proyecto</h2>
+
+            <form class="bg-white shadow-lg rounded-lg p-8 space-y-6">
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" placeholder="Nombre"
+                           class="border p-3 rounded w-full focus:outline-none focus:ring-2 focus:ring-[#004440]">
+
+                    <input type="email" placeholder="Correo"
+                           class="border p-3 rounded w-full focus:outline-none focus:ring-2 focus:ring-[#004440]">
+                </div>
+
+                <textarea placeholder="Mensaje" rows="5"
+                          class="border p-3 rounded w-full focus:outline-none focus:ring-2 focus:ring-[#004440]"></textarea>
+
+                <button class="bg-[#004440] text-white px-8 py-3 rounded hover:bg-[#00695c] transition">
+                    Enviar Mensaje
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#004440] text-white py-5 text-center">
+        <p>© 2025 NovaTech Pro. Innovación que trasciende.</p>
+    </footer>
+
+</body>
+</html>
